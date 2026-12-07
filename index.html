@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -57,7 +58,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            background: rgba(0, 0, 0, 0.92);
+            background: rgba(0, 0, 0, 0.94);
             backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border);
         }
@@ -83,13 +84,13 @@
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 25px;
+            gap: 20px;
             list-style: none;
         }
 
         .nav-links a {
             color: var(--muted);
-            font-size: 13px;
+            font-size: 12px;
             transition: 0.3s;
         }
 
@@ -188,6 +189,7 @@
         section {
             padding: 75px 0;
             border-top: 1px solid var(--border);
+            scroll-margin-top: 72px;
         }
 
         .section-label {
@@ -376,7 +378,7 @@
             color: var(--accent-hover);
         }
 
-        /* PUBLICATIONS */
+        /* PUBLICATIONS & ACHIEVEMENTS */
 
         .publication-list {
             display: grid;
@@ -475,6 +477,16 @@
 
         /* RESPONSIVE */
 
+        @media (max-width: 900px) {
+            .nav-links {
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 11px;
+            }
+        }
+
         @media (max-width: 800px) {
             .nav-links {
                 display: none;
@@ -556,11 +568,13 @@
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#publications">Publications</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
                     <li><a href="#certifications">Certifications</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
 
-                <button class="menu-toggle" id="menuToggle"
+                <button class="menu-toggle"
+                        id="menuToggle"
                         aria-label="Toggle navigation"
                         aria-expanded="false">☰</button>
             </nav>
@@ -592,7 +606,8 @@
                         </a>
 
                         <a href="https://github.com/HennryMalelak"
-                           target="_blank" rel="noopener noreferrer"
+                           target="_blank"
+                           rel="noopener noreferrer"
                            class="btn btn-outline">
                             GitHub Profile ↗
                         </a>
@@ -810,7 +825,8 @@
 
                         <a class="project-link"
                            href="https://github.com/HennryMalelak/Deepfake-Detection"
-                           target="_blank" rel="noopener noreferrer">
+                           target="_blank"
+                           rel="noopener noreferrer">
                             View Repository ↗
                         </a>
                     </article>
@@ -833,7 +849,8 @@
 
                         <a class="project-link"
                            href="https://github.com/HennryMalelak/ForensicRAG"
-                           target="_blank" rel="noopener noreferrer">
+                           target="_blank"
+                           rel="noopener noreferrer">
                             View Repository ↗
                         </a>
                     </article>
@@ -855,7 +872,8 @@
 
                         <a class="project-link"
                            href="https://github.com/HennryMalelak/GraphPlanner"
-                           target="_blank" rel="noopener noreferrer">
+                           target="_blank"
+                           rel="noopener noreferrer">
                             View Repository ↗
                         </a>
                     </article>
@@ -877,7 +895,8 @@
 
                         <a class="project-link"
                            href="https://github.com/HennryMalelak/Indonesian-Shopping-Reviews-Analysis"
-                           target="_blank" rel="noopener noreferrer">
+                           target="_blank"
+                           rel="noopener noreferrer">
                             View Repository ↗
                         </a>
                     </article>
@@ -907,7 +926,8 @@
                         </p>
 
                         <a href="https://jurnal.undhirabali.ac.id/index.php/sintesa/article/view/496"
-                           target="_blank" rel="noopener noreferrer">
+                           target="_blank"
+                           rel="noopener noreferrer">
                             Read Publication ↗
                         </a>
                     </article>
@@ -925,9 +945,92 @@
                         </p>
 
                         <a href="https://doi.org/10.31598/sintechjournal.v4i2.964"
-                           target="_blank" rel="noopener noreferrer">
+                           target="_blank"
+                           rel="noopener noreferrer">
                             View DOI ↗
                         </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- AWARDS & ACHIEVEMENTS -->
+        <section id="achievements">
+            <div class="container">
+                <div class="section-label">Recognition & Achievements</div>
+                <h2 class="section-title">Awards & Achievements</h2>
+
+                <p class="section-description">
+                    Academic achievements, competition awards, and
+                    recognitions earned during my undergraduate studies
+                    at Universitas Dhyana Pura.
+                </p>
+
+                <div class="publication-list">
+
+                    <article class="publication">
+                        <div class="project-type">1st Place · 2020</div>
+                        <h3>
+                            First Place – Outstanding Student Selection
+                            (MAWAPRES) 2020
+                        </h3>
+                        <p>
+                            Awarded First Place in the Undergraduate
+                            Outstanding Student Selection at Universitas
+                            Dhyana Pura, representing the Informatics
+                            Engineering Study Program.
+                        </p>
+                        <a href="https://informatika.undhirabali.ac.id/2020/06/11/mahasiswa-teknik-informatika-terpilih-sebagai-mahasiswa-berprestasi-tingkat-universitas-2020-dan-mewakili-undhira-dalam-mawapres-2020/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            View Official Announcement ↗
+                        </a>
+                    </article>
+
+                    <article class="publication">
+                        <div class="project-type">2nd Place · October 2020</div>
+                        <h3>
+                            Runner-Up – Startup Weekend Indonesia
+                            (SWI) NextGen 2020
+                        </h3>
+                        <p>
+                            Achieved 2nd Place with Team Hatea-Mate
+                            in Startup Weekend Indonesia NextGen 2020.
+                            Team members: Helena, Ni Komang Nilawati,
+                            Kelvin Hennry Loudry Malelak, and Yohanes Desta.
+                        </p>
+                        <p>
+                            Competition: Startup Weekend Indonesia,
+                            in partnership with Google for Startups.
+                        </p>
+                    </article>
+
+                    <article class="publication">
+                        <div class="project-type">1st Rank · 2021</div>
+                        <h3>
+                            First Rank – Yudisium & Graduation XI
+                        </h3>
+                        <p>
+                            Recognized as the First-Ranked Outstanding
+                            and High-Achieving Graduate at the 11th
+                            Yudisium and Graduation Ceremony of
+                            Universitas Dhyana Pura.
+                        </p>
+                    </article>
+
+                    <article class="publication">
+                        <div class="project-type">Best Graduate · 2021</div>
+                        <h3>
+                            Best Graduate – Bachelor of Informatics
+                            Engineering
+                        </h3>
+                        <p>
+                            Recognized as the Best Graduate of the
+                            Bachelor of Informatics Engineering Program
+                            at Universitas Dhyana Pura, during the
+                            11th Yudisium and Graduation Ceremony in 2021.
+                        </p>
                     </article>
 
                 </div>
@@ -943,7 +1046,10 @@
                 <div class="cert-grid">
 
                     <div class="cert-card">
-                        <h3>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</h3>
+                        <h3>
+                            Oracle Cloud Infrastructure 2025
+                            Certified Foundations Associate
+                        </h3>
                         <p>Oracle University</p>
                         <p>Issued: August 23, 2025</p>
                         <p>Certificate ID: 102407933OCI25FNDCFA</p>
@@ -954,7 +1060,8 @@
                         <p>IBM</p>
                         <p>Issued: June 27, 2025</p>
                         <a href="https://www.credly.com/badges/361e5838-fd19-4db6-a4e8-7ffde0ffac0b"
-                           target="_blank" rel="noopener noreferrer">
+                           target="_blank"
+                           rel="noopener noreferrer">
                             Verify Credential ↗
                         </a>
                     </div>
@@ -991,10 +1098,17 @@
                     <div class="contact-links">
                         <a class="btn btn-primary"
                            href="https://github.com/HennryMalelak"
-                           target="_blank" rel="noopener noreferrer">
+                           target="_blank"
+                           rel="noopener noreferrer">
                             GitHub ↗
                         </a>
-                        
+
+                        <a class="btn btn-outline"
+                           href="https://www.linkedin.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
                     </div>
                 </div>
             </div>

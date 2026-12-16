@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Academic and AI Research Portfolio of Hennry Malelak, focusing on Multimodal AI, Deep Learning, LLM, RAG, and Digital Forensics.">
+    <meta name="description" content="Academic, AI Research, and UI/UX Design Portfolio of Hennry Malelak.">
     <meta name="author" content="Hennry Malelak">
     <meta name="theme-color" content="#000000">
 
@@ -17,7 +18,6 @@
         :root {
             --bg: #000000;
             --panel: #101010;
-            --panel-hover: #171717;
             --text: #ffffff;
             --muted: #a3a3a3;
             --accent: #60a5fa;
@@ -83,7 +83,7 @@
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 20px;
+            gap: 18px;
             list-style: none;
         }
 
@@ -183,7 +183,7 @@
             color: var(--accent);
         }
 
-        /* GENERAL SECTIONS */
+        /* SECTIONS */
 
         section {
             padding: 75px 0;
@@ -245,7 +245,14 @@
             margin-bottom: 10px;
         }
 
-        /* RESEARCH INTERESTS */
+        .about-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        /* INTERESTS */
 
         .interest-grid {
             display: grid;
@@ -555,616 +562,595 @@
 
 <body>
 
-    <!-- NAVIGATION -->
-    <header>
+<header>
+    <div class="container">
+        <nav>
+            <a href="#home" class="logo">HM<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">☰</button>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero" id="home" style="border-top: none;">
         <div class="container">
-            <nav>
-                <a href="#home" class="logo">HM<span>.</span></a>
+            <div class="hero-content">
+                <div class="eyebrow">AI Researcher & Engineer</div>
 
-                <ul class="nav-links" id="navLinks">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#research">Research</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#publications">Publications</a></li>
-                    <li><a href="#achievements">Achievements</a></li>
-                    <li><a href="#certifications">Certifications</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
+                <h1>Hennry <span>Malelak</span></h1>
 
-                <button class="menu-toggle"
-                        id="menuToggle"
-                        aria-label="Toggle navigation"
-                        aria-expanded="false">☰</button>
-            </nav>
+                <p class="hero-description">
+                    Master's researcher at Chonnam National University,
+                    focusing on Artificial Intelligence, Multimodal Deep Learning,
+                    Large Language Models, Retrieval-Augmented Generation,
+                    Digital Forensics, and UI/UX Design.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Projects
+                    </a>
+
+                    <a href="https://github.com/HennryMalelak"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-outline">
+                        GitHub Profile ↗
+                    </a>
+                </div>
+            </div>
         </div>
-    </header>
+    </section>
 
-    <main>
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <div class="section-label">Introduction</div>
+            <h2 class="section-title">About Me</h2>
 
-        <!-- HERO -->
-        <section class="hero" id="home" style="border-top: none;">
-            <div class="container">
-                <div class="hero-content">
-                    <div class="eyebrow">AI Researcher & Engineer</div>
-
-                    <h1>
-                        Hennry <span>Malelak</span>
-                    </h1>
-
-                    <p class="hero-description">
-                        Master's researcher at Chonnam National University,
-                        focusing on Artificial Intelligence, Multimodal Deep Learning,
-                        Large Language Models, Retrieval-Augmented Generation,
-                        and Digital Forensics.
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I am a master's student and AI researcher at
+                        Chonnam National University, South Korea.
+                        My academic interests focus on developing
+                        intelligent systems through machine learning
+                        and advanced artificial intelligence techniques.
                     </p>
 
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">
-                            Explore My Projects
-                        </a>
+                    <p>
+                        My research explores multimodal deepfake detection,
+                        combining information from different modalities
+                        to investigate the reliability, robustness, and
+                        interpretability of AI-based detection systems.
+                    </p>
 
-                        <a href="https://github.com/HennryMalelak"
+                    <p>
+                        I am also interested in Large Language Models,
+                        Retrieval-Augmented Generation, graph-based
+                        reasoning, and the application of AI in
+                        digital forensics and security.
+                    </p>
+
+                    <p>
+                        Beyond AI research, I also explore UI/UX design,
+                        focusing on user-centered interfaces, visual design,
+                        and digital experiences.
+                    </p>
+
+                    <div class="about-links">
+                        <a href="https://dribbble.com/HennryMalelak"
                            target="_blank"
                            rel="noopener noreferrer"
-                           class="btn btn-outline">
-                            GitHub Profile ↗
+                           class="btn btn-primary">
+                            Explore UI/UX Designs on Dribbble ↗
                         </a>
                     </div>
                 </div>
-            </div>
-        </section>
 
-        <!-- ABOUT -->
-        <section id="about">
-            <div class="container">
-                <div class="section-label">Introduction</div>
-                <h2 class="section-title">About Me</h2>
-
-                <div class="about-grid">
-                    <div class="about-text">
-                        <p>
-                            I am a master's student and AI researcher at
-                            Chonnam National University, South Korea.
-                            My academic interests focus on developing
-                            intelligent systems through machine learning
-                            and advanced artificial intelligence techniques.
-                        </p>
-
-                        <p>
-                            My research explores multimodal deepfake detection,
-                            combining information from different modalities
-                            to investigate the reliability, robustness, and
-                            interpretability of AI-based detection systems.
-                        </p>
-
-                        <p>
-                            I am also interested in Large Language Models,
-                            Retrieval-Augmented Generation, graph-based
-                            reasoning, and the application of AI in
-                            digital forensics and security.
-                        </p>
-                    </div>
-
-                    <div class="about-card">
-                        <h3>Academic Profile</h3>
-                        <p><strong>Institution:</strong><br>
-                            Chonnam National University
-                        </p>
-                        <p><strong>Academic Level:</strong><br>
-                            Master's Student
-                        </p>
-                        <p><strong>Research Domain:</strong><br>
-                            Artificial Intelligence
-                        </p>
-                        <p><strong>Location:</strong><br>
-                            South Korea
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- RESEARCH INTERESTS -->
-        <section id="research">
-            <div class="container">
-                <div class="section-label">Research Focus</div>
-                <h2 class="section-title">Research Interests</h2>
-
-                <p class="section-description">
-                    My research interests involve intelligent systems,
-                    multimodal learning, and AI-driven approaches to
-                    information analysis and digital security.
-                </p>
-
-                <div class="interest-grid">
-                    <div class="interest-card">
-                        <div class="interest-icon">🧠</div>
-                        <h3>Multimodal AI</h3>
-                        <p>
-                            Learning and analyzing information across
-                            visual, audio, and textual modalities.
-                        </p>
-                    </div>
-
-                    <div class="interest-card">
-                        <div class="interest-icon">🤖</div>
-                        <h3>Deep Learning</h3>
-                        <p>
-                            Neural network architectures and intelligent
-                            models for complex data analysis.
-                        </p>
-                    </div>
-
-                    <div class="interest-card">
-                        <div class="interest-icon">💬</div>
-                        <h3>Large Language Models</h3>
-                        <p>
-                            LLM-based reasoning, language understanding,
-                            and intelligent applications.
-                        </p>
-                    </div>
-
-                    <div class="interest-card">
-                        <div class="interest-icon">🔎</div>
-                        <h3>RAG Systems</h3>
-                        <p>
-                            Retrieval-Augmented Generation for
-                            knowledge-grounded information processing.
-                        </p>
-                    </div>
-
-                    <div class="interest-card">
-                        <div class="interest-icon">🛡️</div>
-                        <h3>AI Security & Forensics</h3>
-                        <p>
-                            AI-based approaches to digital evidence,
-                            forensic analysis, and system reliability.
-                        </p>
-                    </div>
-
-                    <div class="interest-card">
-                        <div class="interest-icon">☁️</div>
-                        <h3>Cloud Computing</h3>
-                        <p>
-                            Cloud infrastructure and technologies
-                            supporting modern computing systems.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- TECHNICAL SKILLS -->
-        <section id="skills">
-            <div class="container">
-                <div class="section-label">Technical Expertise</div>
-                <h2 class="section-title">Technical Skills</h2>
-
-                <div class="skills-wrapper">
-
-                    <div class="skill-group">
-                        <h3>Artificial Intelligence & Machine Learning</h3>
-                        <div class="tags">
-                            <span class="tag">Machine Learning</span>
-                            <span class="tag">Deep Learning</span>
-                            <span class="tag">Multimodal AI</span>
-                            <span class="tag">LLM</span>
-                            <span class="tag">RAG</span>
-                            <span class="tag">Computer Vision</span>
-                            <span class="tag">NLP</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-group">
-                        <h3>Research & Development</h3>
-                        <div class="tags">
-                            <span class="tag">Model Development</span>
-                            <span class="tag">Experimental Evaluation</span>
-                            <span class="tag">Ablation Study</span>
-                            <span class="tag">Data Analysis</span>
-                            <span class="tag">Digital Forensics</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-group">
-                        <h3>Programming & Tools</h3>
-                        <div class="tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Git</span>
-                            <span class="tag">GitHub</span>
-                            <span class="tag">Jupyter Notebook</span>
-                            <span class="tag">Google Colab</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-group">
-                        <h3>Cloud & Infrastructure</h3>
-                        <div class="tags">
-                            <span class="tag">Oracle Cloud Infrastructure</span>
-                            <span class="tag">IBM Cloud</span>
-                            <span class="tag">Aruba Networking</span>
-                            <span class="tag">Cloud Computing</span>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section id="projects">
-            <div class="container">
-                <div class="section-label">Research & Development</div>
-                <h2 class="section-title">Featured Projects</h2>
-
-                <p class="section-description">
-                    Selected research and development projects
-                    involving AI, language models, graph reasoning,
-                    and digital forensics.
-                </p>
-
-                <div class="project-grid">
-
-                    <article class="project-card">
-                        <div class="project-type">AI Research</div>
-                        <h3>Multimodal Deepfake Detection</h3>
-                        <p>
-                            Research on multimodal deepfake detection,
-                            investigating the integration of visual,
-                            audio, and textual information to improve
-                            detection performance and robustness.
-                        </p>
-
-                        <div class="tags">
-                            <span class="tag">Multimodal AI</span>
-                            <span class="tag">Deep Learning</span>
-                            <span class="tag">Deepfake Detection</span>
-                        </div>
-
-                        <a class="project-link"
-                           href="https://github.com/HennryMalelak/Deepfake-Detection"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            View Repository ↗
-                        </a>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-type">AI & Digital Forensics</div>
-                        <h3>ForensicRAG</h3>
-                        <p>
-                            A text-based Retrieval-Augmented Generation
-                            system for fake news detection, exploring
-                            retrieval and language generation for
-                            evidence-grounded analysis.
-                        </p>
-
-                        <div class="tags">
-                            <span class="tag">RAG</span>
-                            <span class="tag">LLM</span>
-                            <span class="tag">Fake News Detection</span>
-                            <span class="tag">Digital Forensics</span>
-                        </div>
-
-                        <a class="project-link"
-                           href="https://github.com/HennryMalelak/ForensicRAG"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            View Repository ↗
-                        </a>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-type">Graph-based AI</div>
-                        <h3>GraphPlanner</h3>
-                        <p>
-                            An LLM-guided graph-based reasoning and
-                            path-planning project focused on exploring
-                            structured decision-making and path reasoning.
-                        </p>
-
-                        <div class="tags">
-                            <span class="tag">LLM</span>
-                            <span class="tag">Graph Reasoning</span>
-                            <span class="tag">Path Planning</span>
-                        </div>
-
-                        <a class="project-link"
-                           href="https://github.com/HennryMalelak/GraphPlanner"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            View Repository ↗
-                        </a>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-type">Data Science</div>
-                        <h3>Indonesian Shopping Reviews Analysis</h3>
-                        <p>
-                            A data analysis project involving Indonesian
-                            shopping reviews, focusing on extracting
-                            insights from user-generated textual data.
-                        </p>
-
-                        <div class="tags">
-                            <span class="tag">Data Analysis</span>
-                            <span class="tag">NLP</span>
-                            <span class="tag">Python</span>
-                        </div>
-
-                        <a class="project-link"
-                           href="https://github.com/HennryMalelak/Indonesian-Shopping-Reviews-Analysis"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            View Repository ↗
-                        </a>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- PUBLICATIONS -->
-        <section id="publications">
-            <div class="container">
-                <div class="section-label">Academic Contributions</div>
-                <h2 class="section-title">Publications</h2>
-
-                <div class="publication-list">
-
-                    <article class="publication">
-                        <h3>
-                            ForensicRAG: A Text-Based Retrieval-Augmented
-                            Generation System for Fake News Detection
-                        </h3>
-
-                        <p>
-                            Research on a text-based Retrieval-Augmented
-                            Generation (RAG) system for fake news detection,
-                            combining information retrieval and language
-                            generation for evidence-grounded analysis.
-                        </p>
-
-                        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6264624"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            View Paper on SSRN ↗
-                        </a>
-                    </article>
-
-                    <article class="publication">
-                        <h3>
-                            Designing a Monitoring System for Monitoring
-                            Damage to Learning Facilities at Dhyana Pura University
-                        </h3>
-
-                        <p>
-                            Academic publication on the design of a
-                            monitoring system for identifying damage
-                            to university learning facilities.
-                        </p>
-
-                        <a href="https://jurnal.undhirabali.ac.id/index.php/sintesa/article/view/496"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Read Publication ↗
-                        </a>
-                    </article>
-
-                    <article class="publication">
-                        <h3>
-                            Implementation of Naive Bayes Classification
-                            in Predicting Student Study Length
-                            (Case Study: Dhyana Pura University)
-                        </h3>
-
-                        <p>
-                            Research applying Naive Bayes classification
-                            to predict student study duration.
-                        </p>
-
-                        <a href="https://doi.org/10.31598/sintechjournal.v4i2.964"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            View DOI ↗
-                        </a>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- AWARDS & ACHIEVEMENTS -->
-        <section id="achievements">
-            <div class="container">
-                <div class="section-label">Recognition & Achievements</div>
-                <h2 class="section-title">Awards & Achievements</h2>
-
-                <p class="section-description">
-                    Academic achievements, competition awards, and
-                    recognitions earned during my undergraduate studies
-                    at Universitas Dhyana Pura.
-                </p>
-
-                <div class="publication-list">
-
-                    <article class="publication">
-                        <div class="project-type">1st Place · 2020</div>
-                        <h3>
-                            First Place – Outstanding Student Selection
-                            (MAWAPRES) 2020
-                        </h3>
-                        <p>
-                            Awarded First Place in the Undergraduate
-                            Outstanding Student Selection at Universitas
-                            Dhyana Pura, representing the Informatics
-                            Engineering Study Program.
-                        </p>
-
-                        <a href="https://informatika.undhirabali.ac.id/2020/06/11/mahasiswa-teknik-informatika-terpilih-sebagai-mahasiswa-berprestasi-tingkat-universitas-2020-dan-mewakili-undhira-dalam-mawapres-2020/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            View Official Announcement ↗
-                        </a>
-                    </article>
-
-                    <article class="publication">
-                        <div class="project-type">2nd Place · October 2020</div>
-                        <h3>
-                            Runner-Up – Startup Weekend Indonesia
-                            (SWI) NextGen 2020
-                        </h3>
-                        <p>
-                            Achieved 2nd Place with Team Hatea-Mate
-                            in Startup Weekend Indonesia NextGen 2020.
-                            Team members: Helena, Ni Komang Nilawati,
-                            Kelvin Hennry, and Yohanes Desta.
-                        </p>
-                        <p>
-                            Competition: Startup Weekend Indonesia,
-                            in partnership with Google for Startups.
-                        </p>
-                    </article>
-
-                    <article class="publication">
-                        <div class="project-type">1st Rank · 2021</div>
-                        <h3>
-                            First Rank – Yudisium & Graduation XI
-                        </h3>
-                        <p>
-                            Recognized as the First-Ranked Outstanding
-                            and High-Achieving Graduate at the 11th
-                            Yudisium and Graduation Ceremony of
-                            Universitas Dhyana Pura.
-                        </p>
-                    </article>
-
-                    <article class="publication">
-                        <div class="project-type">Best Graduate · 2021</div>
-                        <h3>
-                            Best Graduate – Bachelor of Informatics
-                            Engineering
-                        </h3>
-                        <p>
-                            Recognized as the Best Graduate of the
-                            Bachelor of Informatics Engineering Program
-                            at Universitas Dhyana Pura, during the
-                            11th Yudisium and Graduation Ceremony in 2021.
-                        </p>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- CERTIFICATIONS -->
-        <section id="certifications">
-            <div class="container">
-                <div class="section-label">Professional Development</div>
-                <h2 class="section-title">Certifications</h2>
-
-                <div class="cert-grid">
-
-                    <div class="cert-card">
-                        <h3>
-                            Oracle Cloud Infrastructure 2025
-                            Certified Foundations Associate
-                        </h3>
-                        <p>Oracle University</p>
-                        <p>Issued: August 23, 2025</p>
-                        <p>Certificate ID: 102407933OCI25FNDCFA</p>
-                    </div>
-
-                    <div class="cert-card">
-                        <h3>IBM Cloud Advocate Essentials</h3>
-                        <p>IBM</p>
-                        <p>Issued: June 27, 2025</p>
-                        <a href="https://www.credly.com/badges/361e5838-fd19-4db6-a4e8-7ffde0ffac0b"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Verify Credential ↗
-                        </a>
-                    </div>
-
-                    <div class="cert-card">
-                        <h3>Aruba Certification of Proficiency</h3>
-                        <p>Aruba Networking</p>
-                        <p>Networking Technologies</p>
-                    </div>
-
-                    <div class="cert-card">
-                        <h3>AI Junior Developer</h3>
-                        <p>Dicoding – Digital Talent Scholarship (DTS)</p>
-                        <p>Artificial Intelligence Development</p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section id="contact">
-            <div class="container">
-                <div class="section-label">Get in Touch</div>
-                <h2 class="section-title">Contact</h2>
-
-                <div class="contact-box">
-                    <p>
-                        I am interested in academic collaboration,
-                        AI research, and technology development.
-                        Feel free to explore my work or connect with me.
+                <div class="about-card">
+                    <h3>Academic Profile</h3>
+                    <p><strong>Institution:</strong><br>
+                        Chonnam National University
                     </p>
+                    <p><strong>Academic Level:</strong><br>
+                        Master's Student
+                    </p>
+                    <p><strong>Research Domain:</strong><br>
+                        Artificial Intelligence
+                    </p>
+                    <p><strong>Location:</strong><br>
+                        South Korea
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                    <div class="contact-links">
-                        <a class="btn btn-primary"
-                           href="https://github.com/HennryMalelak"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
+    <!-- RESEARCH INTERESTS -->
+    <section id="research">
+        <div class="container">
+            <div class="section-label">Research Focus</div>
+            <h2 class="section-title">Research Interests</h2>
+
+            <p class="section-description">
+                My research interests involve intelligent systems,
+                multimodal learning, and AI-driven approaches to
+                information analysis and digital security.
+            </p>
+
+            <div class="interest-grid">
+                <div class="interest-card">
+                    <div class="interest-icon">🧠</div>
+                    <h3>Multimodal AI</h3>
+                    <p>Learning and analyzing information across visual, audio, and textual modalities.</p>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-icon">🤖</div>
+                    <h3>Deep Learning</h3>
+                    <p>Neural network architectures and intelligent models for complex data analysis.</p>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-icon">💬</div>
+                    <h3>Large Language Models</h3>
+                    <p>LLM reasoning, language understanding, and intelligent applications.</p>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-icon">🔎</div>
+                    <h3>RAG Systems</h3>
+                    <p>Retrieval-Augmented Generation for knowledge-grounded information processing.</p>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-icon">🛡️</div>
+                    <h3>AI Security & Forensics</h3>
+                    <p>AI-based approaches to digital evidence, forensic analysis, and system reliability.</p>
+                </div>
+
+                <div class="interest-card">
+                    <div class="interest-icon">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>User-centered interfaces, visual design, and digital experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-label">Technical Expertise</div>
+            <h2 class="section-title">Technical Skills</h2>
+
+            <div class="skills-wrapper">
+                <div class="skill-group">
+                    <h3>Artificial Intelligence & Machine Learning</h3>
+                    <div class="tags">
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Deep Learning</span>
+                        <span class="tag">Multimodal AI</span>
+                        <span class="tag">LLM</span>
+                        <span class="tag">RAG</span>
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">NLP</span>
+                         <span class="tag">Graph</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Research & Development</h3>
+                    <div class="tags">
+                        <span class="tag">Model Development</span>
+                        <span class="tag">Experimental Evaluation</span>
+                        <span class="tag">Ablation Study</span>
+                        <span class="tag">Data Analysis</span>
+                        <span class="tag">Digital Forensics</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Programming & Tools</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Git</span>
+                        <span class="tag">GitHub</span>
+                        <span class="tag">Jupyter Notebook</span>
+                        <span class="tag">Google Colab</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Cloud & Infrastructure</h3>
+                    <div class="tags">
+                        <span class="tag">Oracle Cloud Infrastructure</span>
+                        <span class="tag">IBM Cloud</span>
+                        <span class="tag">Aruba Networking</span>
+                        <span class="tag">Cloud Computing</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>UI/UX & Design</h3>
+                    <div class="tags">
+                        <span class="tag">UI Design</span>
+                        <span class="tag">UX Design</span>
+                        <span class="tag">User-Centered Design</span>
+                        <span class="tag">Visual Design</span>
                     </div>
                 </div>
             </div>
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer>
-        <div class="container">
-            <p>
-                © <span id="year"></span> Hennry Malelak.
-                Academic & AI Research Portfolio.
-            </p>
         </div>
-    </footer>
+    </section>
 
-    <script>
-        // Automatically update copyright year
-        document.getElementById("year").textContent =
-            new Date().getFullYear();
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-label">Research & Development</div>
+            <h2 class="section-title">Featured Projects</h2>
 
-        // Mobile navigation
-        const menuToggle = document.getElementById("menuToggle");
-        const navLinks = document.getElementById("navLinks");
+            <p class="section-description">
+                Selected research and development projects involving AI,
+                language models, graph reasoning, and digital forensics.
+            </p>
 
-        menuToggle.addEventListener("click", function () {
-            const isOpen = navLinks.classList.toggle("active");
+            <div class="project-grid">
 
-            menuToggle.setAttribute("aria-expanded", isOpen);
-            menuToggle.textContent = isOpen ? "✕" : "☰";
+                <article class="project-card">
+                    <div class="project-type">AI Research</div>
+                    <h3>Multimodal Deepfake Detection</h3>
+                    <p>
+                        Research on multimodal deepfake detection,
+                        investigating the integration of visual,
+                        audio, and textual information to improve
+                        detection performance and robustness.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">Multimodal AI</span>
+                        <span class="tag">Deep Learning</span>
+                        <span class="tag">Deepfake Detection</span>
+                    </div>
+                    <a class="project-link"
+                       href="https://github.com/HennryMalelak/Deepfake-Detection"
+                       target="_blank" rel="noopener noreferrer">
+                        View Repository ↗
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-type">AI & Digital Forensics</div>
+                    <h3>ForensicRAG</h3>
+                    <p>
+                        A text-based Retrieval-Augmented Generation
+                        system for fake news detection, exploring
+                        retrieval and language generation for
+                        evidence-grounded analysis.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">RAG</span>
+                        <span class="tag">LLM</span>
+                        <span class="tag">Fake News Detection</span>
+                        <span class="tag">Digital Forensics</span>
+                    </div>
+                    <a class="project-link"
+                       href="https://github.com/HennryMalelak/ForensicRAG"
+                       target="_blank" rel="noopener noreferrer">
+                        View Repository ↗
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-type">Graph-based AI</div>
+                    <h3>GraphPlanner</h3>
+                    <p>
+                        An LLM-guided graph-based reasoning and
+                        path-planning project focused on structured
+                        decision-making and path reasoning.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">LLM</span>
+                        <span class="tag">Graph Reasoning</span>
+                        <span class="tag">Path Planning</span>
+                    </div>
+                    <a class="project-link"
+                       href="https://github.com/HennryMalelak/GraphPlanner"
+                       target="_blank" rel="noopener noreferrer">
+                        View Repository ↗
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-type">Data Science</div>
+                    <h3>Indonesian Shopping Reviews Analysis</h3>
+                    <p>
+                        A data analysis project involving Indonesian
+                        shopping reviews, focusing on extracting
+                        insights from user-generated textual data.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">Data Analysis</span>
+                        <span class="tag">NLP</span>
+                        <span class="tag">Python</span>
+                    </div>
+                    <a class="project-link"
+                       href="https://github.com/HennryMalelak/Indonesian-Shopping-Reviews-Analysis"
+                       target="_blank" rel="noopener noreferrer">
+                        View Repository ↗
+                    </a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section id="publications">
+        <div class="container">
+            <div class="section-label">Academic Contributions</div>
+            <h2 class="section-title">Publications</h2>
+
+            <div class="publication-list">
+
+                <article class="publication">
+                    <h3>
+                        ForensicRAG: A Text-Based Retrieval-Augmented
+                        Generation System for Fake News Detection
+                    </h3>
+                    <p>
+                        Research on a text-based Retrieval-Augmented
+                        Generation (RAG) system for fake news detection,
+                        combining information retrieval and language
+                        generation for evidence-grounded analysis.
+                    </p>
+                    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6264624"
+                       target="_blank" rel="noopener noreferrer">
+                        View Paper on SSRN ↗
+                    </a>
+                </article>
+
+                <article class="publication">
+                    <h3>
+                        Designing a Monitoring System for Monitoring
+                        Damage to Learning Facilities at Dhyana Pura University
+                    </h3>
+                    <p>
+                        Academic publication on the design of a monitoring
+                        system for identifying damage to university
+                        learning facilities.
+                    </p>
+                    <a href="https://jurnal.undhirabali.ac.id/index.php/sintesa/article/view/496"
+                       target="_blank" rel="noopener noreferrer">
+                        Read Publication ↗
+                    </a>
+                </article>
+
+                <article class="publication">
+                    <h3>
+                        Implementation of Naive Bayes Classification
+                        in Predicting Student Study Length
+                        (Case Study: Dhyana Pura University)
+                    </h3>
+                    <p>
+                        Research applying Naive Bayes classification
+                        to predict student study duration.
+                    </p>
+                    <a href="https://doi.org/10.31598/sintechjournal.v4i2.964"
+                       target="_blank" rel="noopener noreferrer">
+                        View DOI ↗
+                    </a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- AWARDS & ACHIEVEMENTS -->
+    <section id="achievements">
+        <div class="container">
+            <div class="section-label">Recognition & Achievements</div>
+            <h2 class="section-title">Awards & Achievements</h2>
+
+            <p class="section-description">
+                Academic achievements, competition awards, and
+                recognitions earned during my undergraduate studies
+                at Universitas Dhyana Pura.
+            </p>
+
+            <div class="publication-list">
+
+                <article class="publication">
+                    <div class="project-type">1st Place · 2020</div>
+                    <h3>
+                        First Place – Outstanding Student Selection
+                        (MAWAPRES) 2020
+                    </h3>
+                    <p>
+                        Awarded First Place in the Undergraduate
+                        Outstanding Student Selection at Universitas
+                        Dhyana Pura, representing the Informatics
+                        Engineering Study Program.
+                    </p>
+                    <a href="https://informatika.undhirabali.ac.id/2020/06/11/mahasiswa-teknik-informatika-terpilih-sebagai-mahasiswa-berprestasi-tingkat-universitas-2020-dan-mewakili-undhira-dalam-mawapres-2020/"
+                       target="_blank" rel="noopener noreferrer">
+                        View Official Announcement ↗
+                    </a>
+                </article>
+
+                <article class="publication">
+                    <div class="project-type">2nd Place · October 2020</div>
+                    <h3>
+                        Runner-Up – Startup Weekend Indonesia
+                        (SWI) NextGen 2020
+                    </h3>
+                    <p>
+                        Achieved 2nd Place with Team Hatea-Mate
+                        in Startup Weekend Indonesia NextGen 2020.
+                        Team members: Helena, Ni Komang Nilawati,
+                        Kelvin Hennry Loudry Malelak, and Yohanes Desta.
+                    </p>
+                    <p>
+                        Competition: Startup Weekend Indonesia,
+                        in partnership with Google for Startups.
+                    </p>
+                </article>
+
+                <article class="publication">
+                    <div class="project-type">1st Rank · 2021</div>
+                    <h3>First Rank – Yudisium & Graduation XI</h3>
+                    <p>
+                        Recognized as the First-Ranked Outstanding
+                        and High-Achieving Graduate at the 11th
+                        Yudisium and Graduation Ceremony of
+                        Universitas Dhyana Pura.
+                    </p>
+                </article>
+
+                <article class="publication">
+                    <div class="project-type">Best Graduate · 2021</div>
+                    <h3>
+                        Best Graduate – Bachelor of Informatics Engineering
+                    </h3>
+                    <p>
+                        Recognized as the Best Graduate of the
+                        Bachelor of Informatics Engineering Program
+                        at Universitas Dhyana Pura, during the
+                        11th Yudisium and Graduation Ceremony in 2021.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications">
+        <div class="container">
+            <div class="section-label">Professional Development</div>
+            <h2 class="section-title">Certifications</h2>
+
+            <div class="cert-grid">
+
+                <div class="cert-card">
+                    <h3>
+                        Oracle Cloud Infrastructure 2025
+                        Certified Foundations Associate
+                    </h3>
+                    <p>Oracle University</p>
+                    <p>Issued: August 23, 2025</p>
+                    <p>Certificate ID: 102407933OCI25FNDCFA</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3>IBM Cloud Advocate Essentials</h3>
+                    <p>IBM</p>
+                    <p>Issued: June 27, 2025</p>
+                    <a href="https://www.credly.com/badges/361e5838-fd19-4db6-a4e8-7ffde0ffac0b"
+                       target="_blank" rel="noopener noreferrer">
+                        Verify Credential ↗
+                    </a>
+                </div>
+
+                <div class="cert-card">
+                    <h3>Aruba Certification of Proficiency</h3>
+                    <p>Aruba Networking</p>
+                    <p>Networking Technologies</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3>AI Junior Developer</h3>
+                    <p>Dicoding – Digital Talent Scholarship (DTS)</p>
+                    <p>Artificial Intelligence Development</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-label">Get in Touch</div>
+            <h2 class="section-title">Contact</h2>
+
+            <div class="contact-box">
+                <p>
+                    I am interested in academic collaboration,
+                    AI research, UI/UX design, and technology development.
+                    Feel free to explore my work or connect with me.
+                </p>
+
+                <div class="contact-links">
+                    <a class="btn btn-primary"
+                       href="https://github.com/HennryMalelak"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a class="btn btn-outline"
+                       href="https://dribbble.com/HennryMalelak"
+                       target="_blank" rel="noopener noreferrer">
+                        Dribbble ↗
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>
+            © <span id="year"></span> Hennry Malelak.
+            Academic, AI Research & Design Portfolio.
+        </p>
+    </div>
+</footer>
+
+<script>
+    // Automatically update copyright year
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+        const isOpen = navLinks.classList.toggle("active");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    // Close mobile menu after selecting a section
+    document.querySelectorAll(".nav-links a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            navLinks.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.textContent = "☰";
         });
-
-        // Close mobile menu after selecting a section
-        document.querySelectorAll(".nav-links a").forEach(function (link) {
-            link.addEventListener("click", function () {
-                navLinks.classList.remove("active");
-                menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.textContent = "☰";
-            });
-        });
-    </script>
+    });
+</script>
 
 </body>
 </html>

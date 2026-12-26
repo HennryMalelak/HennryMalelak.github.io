@@ -2,1155 +2,1216 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Academic, AI Research, and UI/UX Design Portfolio of Hennry Malelak.">
-    <meta name="author" content="Hennry Malelak">
-    <meta name="theme-color" content="#000000">
-
-    <title>Hennry Malelak | AI Researcher & Engineer</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --bg: #000000;
-            --panel: #101010;
-            --text: #ffffff;
-            --muted: #a3a3a3;
-            --accent: #60a5fa;
-            --accent-hover: #93c5fd;
-            --border: #292929;
-            --max-width: 1120px;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.7;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        .container {
-            width: 90%;
-            max-width: var(--max-width);
-            margin: auto;
-        }
-
-        /* NAVIGATION */
-
-        header {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(0, 0, 0, 0.94);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--border);
-        }
-
-        nav {
-            min-height: 72px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 20px;
-        }
-
-        .logo {
-            font-size: 21px;
-            font-weight: 800;
-            letter-spacing: -1px;
-        }
-
-        .logo span {
-            color: var(--accent);
-        }
-
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 18px;
-            list-style: none;
-        }
-
-        .nav-links a {
-            color: var(--muted);
-            font-size: 12px;
-            transition: 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: var(--accent);
-        }
-
-        .menu-toggle {
-            display: none;
-            background: none;
-            border: 1px solid var(--border);
-            color: white;
-            border-radius: 6px;
-            padding: 7px 10px;
-            font-size: 20px;
-            cursor: pointer;
-        }
-
-        /* HERO */
-
-        .hero {
-            min-height: 570px;
-            display: flex;
-            align-items: center;
-            padding: 100px 0;
-        }
-
-        .hero-content {
-            max-width: 850px;
-        }
-
-        .eyebrow {
-            color: var(--accent);
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 18px;
-        }
-
-        .hero h1 {
-            font-size: clamp(38px, 7vw, 68px);
-            line-height: 1.12;
-            letter-spacing: -3px;
-            margin-bottom: 22px;
-        }
-
-        .hero h1 span {
-            color: var(--accent);
-        }
-
-        .hero-description {
-            max-width: 720px;
-            color: var(--muted);
-            font-size: 16px;
-            margin-bottom: 30px;
-        }
-
-        .hero-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 14px;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 11px 21px;
-            border-radius: 6px;
-            font-size: 13px;
-            font-weight: 700;
-            transition: 0.3s;
-        }
-
-        .btn-primary {
-            background: var(--accent);
-            color: #000;
-        }
-
-        .btn-primary:hover {
-            background: var(--accent-hover);
-            transform: translateY(-2px);
-        }
-
-        .btn-outline {
-            border: 1px solid var(--border);
-            color: white;
-        }
-
-        .btn-outline:hover {
-            border-color: var(--accent);
-            color: var(--accent);
-        }
-
-        /* SECTIONS */
-
-        section {
-            padding: 75px 0;
-            border-top: 1px solid var(--border);
-            scroll-margin-top: 72px;
-        }
-
-        .section-label {
-            color: var(--accent);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 10px;
-        }
-
-        .section-title {
-            font-size: 32px;
-            letter-spacing: -1px;
-            margin-bottom: 25px;
-        }
-
-        .section-description {
-            max-width: 780px;
-            color: var(--muted);
-            font-size: 14px;
-        }
-
-        /* ABOUT */
-
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1.3fr 0.7fr;
-            gap: 45px;
-            align-items: start;
-        }
-
-        .about-text p {
-            color: var(--muted);
-            font-size: 14px;
-            margin-bottom: 16px;
-        }
-
-        .about-card {
-            background: var(--panel);
-            border: 1px solid var(--border);
-            padding: 25px;
-            border-radius: 10px;
-        }
-
-        .about-card h3 {
-            font-size: 16px;
-            margin-bottom: 15px;
-        }
-
-        .about-card p {
-            color: var(--muted);
-            font-size: 13px;
-            margin-bottom: 10px;
-        }
-
-        .about-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 20px;
-        }
-
-        /* INTERESTS */
-
-        .interest-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 16px;
-            margin-top: 30px;
-        }
-
-        .interest-card {
-            background: var(--panel);
-            border: 1px solid var(--border);
-            padding: 23px;
-            border-radius: 9px;
-            transition: 0.3s;
-        }
-
-        .interest-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-4px);
-        }
-
-        .interest-icon {
-            font-size: 25px;
-            margin-bottom: 13px;
-        }
-
-        .interest-card h3 {
-            font-size: 15px;
-            margin-bottom: 8px;
-        }
-
-        .interest-card p {
-            color: var(--muted);
-            font-size: 12px;
-        }
-
-        /* SKILLS */
-
-        .skills-wrapper {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
-            margin-top: 30px;
-        }
-
-        .skill-group {
-            background: var(--panel);
-            border: 1px solid var(--border);
-            padding: 23px;
-            border-radius: 9px;
-        }
-
-        .skill-group h3 {
-            font-size: 15px;
-            margin-bottom: 15px;
-        }
-
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 9px;
-        }
-
-        .tag {
-            background: #1c1c1c;
-            border: 1px solid #333;
-            color: #d4d4d4;
-            padding: 6px 11px;
-            border-radius: 5px;
-            font-size: 11px;
-        }
-
-        /* PROJECTS */
-
-        .project-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 18px;
-            margin-top: 30px;
-        }
-
-        .project-card {
-            background: var(--panel);
-            border: 1px solid var(--border);
-            border-radius: 9px;
-            padding: 25px;
-            display: flex;
-            flex-direction: column;
-            transition: 0.3s;
-        }
-
-        .project-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-4px);
-        }
-
-        .project-type {
-            color: var(--accent);
-            font-size: 10px;
-            font-weight: 700;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-        }
-
-        .project-card h3 {
-            font-size: 19px;
-            margin-bottom: 12px;
-        }
-
-        .project-card p {
-            color: var(--muted);
-            font-size: 13px;
-            margin-bottom: 18px;
-        }
-
-        .project-card .tags {
-            margin-top: auto;
-            margin-bottom: 20px;
-        }
-
-        .project-link {
-            color: var(--accent);
-            font-size: 12px;
-            font-weight: 700;
-        }
-
-        .project-link:hover {
-            color: var(--accent-hover);
-        }
-
-        /* PUBLICATIONS & ACHIEVEMENTS */
-
-        .publication-list {
-            display: grid;
-            gap: 15px;
-            margin-top: 30px;
-        }
-
-        .publication {
-            background: var(--panel);
-            border: 1px solid var(--border);
-            padding: 22px;
-            border-radius: 8px;
-        }
-
-        .publication h3 {
-            font-size: 15px;
-            margin-bottom: 9px;
-        }
-
-        .publication p {
-            color: var(--muted);
-            font-size: 12px;
-            margin-bottom: 10px;
-        }
-
-        .publication a {
-            color: var(--accent);
-            font-size: 12px;
-            font-weight: 600;
-        }
-
-        /* CERTIFICATIONS */
-
-        .cert-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 15px;
-            margin-top: 30px;
-        }
-
-        .cert-card {
-            background: var(--panel);
-            border: 1px solid var(--border);
-            padding: 21px;
-            border-radius: 8px;
-        }
-
-        .cert-card h3 {
-            font-size: 14px;
-            margin-bottom: 8px;
-        }
-
-        .cert-card p {
-            color: var(--muted);
-            font-size: 12px;
-        }
-
-        .cert-card a {
-            display: inline-block;
-            color: var(--accent);
-            font-size: 11px;
-            margin-top: 10px;
-        }
-
-        /* CONTACT */
-
-        .contact-box {
-            background: var(--panel);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 35px;
-            margin-top: 25px;
-        }
-
-        .contact-box p {
-            color: var(--muted);
-            font-size: 14px;
-            margin-bottom: 22px;
-        }
-
-        .contact-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-
-        /* FOOTER */
-
-        footer {
-            border-top: 1px solid var(--border);
-            padding: 25px 0;
-            text-align: center;
-            color: var(--muted);
-            font-size: 11px;
-        }
-
-        /* RESPONSIVE */
-
-        @media (max-width: 900px) {
-            .nav-links {
-                gap: 12px;
-            }
-
-            .nav-links a {
-                font-size: 11px;
-            }
-        }
-
-        @media (max-width: 800px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 72px;
-                left: 0;
-                right: 0;
-                background: #080808;
-                border-bottom: 1px solid var(--border);
-                padding: 20px 5%;
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 15px;
-            }
-
-            .nav-links.active {
-                display: flex;
-            }
-
-            .menu-toggle {
-                display: block;
-            }
-
-            .about-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .interest-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .skills-wrapper {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        @media (max-width: 560px) {
-            .hero {
-                min-height: auto;
-                padding: 85px 0;
-            }
-
-            .hero h1 {
-                letter-spacing: -2px;
-            }
-
-            .section-title {
-                font-size: 27px;
-            }
-
-            .interest-grid,
-            .project-grid,
-            .cert-grid {
-                grid-template-columns: 1fr;
-            }
-
-            section {
-                padding: 60px 0;
-            }
-
-            .contact-box {
-                padding: 23px;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kelvin Hennry Loudry Malelak — AI Researcher, Website Developer, and UI/UX Designer.">
+  <meta name="author" content="Kelvin Hennry Loudry Malelak">
+  <title>K. Hennry L. Malelak | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --background: #000000;
+      --surface: #101010;
+      --surface-light: #171717;
+      --border: #252525;
+      --text: #f5f5f5;
+      --muted: #a1a1aa;
+      --accent: #60a5fa;
+      --accent-hover: #93c5fd;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.8px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 13px;
+      transition: 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 25px;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 95px 0;
+      scroll-margin-top: 70px;
+    }
+
+    .section-label {
+      color: var(--accent);
+      text-transform: uppercase;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(28px, 4vw, 38px);
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      margin-bottom: 35px;
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+      padding: 100px 0;
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      padding: 7px 14px;
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      color: var(--accent);
+      font-size: 12px;
+      margin-bottom: 25px;
+      background: var(--surface);
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.12;
+      letter-spacing: -3px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero-description {
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      transition: 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 35px;
+      align-items: start;
+    }
+
+    .about-text {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .about-text p {
+      margin-bottom: 17px;
+    }
+
+    .info-card,
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 25px;
+      transition: 0.25s;
+    }
+
+    .info-card:hover,
+    .card:hover {
+      border-color: #3b82f6;
+      transform: translateY(-3px);
+    }
+
+    .info-item {
+      margin-bottom: 17px;
+    }
+
+    .info-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-item strong {
+      display: block;
+      font-size: 12px;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+
+    .info-item span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .card-meta {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .card-link {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      margin-top: 15px;
+    }
+
+    .card-link:hover {
+      color: var(--accent-hover);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .skill-card h3 {
+      font-size: 15px;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-tag {
+      font-size: 11px;
+      color: #d4d4d8;
+      background: var(--surface-light);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 5px 9px;
+    }
+
+    .timeline {
+      position: relative;
+      border-left: 1px solid #333;
+      margin-left: 8px;
+      padding-left: 28px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 30px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -34px;
+      top: 8px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px #111;
+    }
+
+    .timeline-item h3 {
+      font-size: 16px;
+      margin-bottom: 3px;
+    }
+
+    .timeline-date {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .publication-card {
+      margin-bottom: 15px;
+    }
+
+    .publication-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .publication-card h3 {
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+
+    .publication-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .publication-type {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 22px;
+      border-radius: 10px;
+    }
+
+    .contact-card strong {
+      display: block;
+      color: var(--accent);
+      font-size: 13px;
+      margin-bottom: 5px;
+    }
+
+    .contact-card a,
+    .contact-card span {
+      font-size: 13px;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+    }
+
+    .contact-card a:hover {
+      color: var(--accent);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 25px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-accent {
+      color: var(--accent);
+    }
+
+    @media (max-width: 850px) {
+      .nav-links {
+        gap: 13px;
+      }
+
+      .nav-links a {
+        font-size: 11px;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 650px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        padding: 20px 5%;
+        background: #080808;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 17px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links a {
+        font-size: 13px;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+
+      .hero {
+        min-height: 75vh;
+      }
+
+      .hero h1 {
+        letter-spacing: -2px;
+      }
+
+      .about-grid,
+      .grid,
+      .skills-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-    <div class="container">
-        <nav>
-            <a href="#home" class="logo">HM<span>.</span></a>
+  <header>
+    <nav class="container">
+      <a href="#home" class="logo">Kelvin<span>.</span></a>
 
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#about">About</a></li>
-                <li><a href="#research">Research</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#publications">Publications</a></li>
-                <li><a href="#achievements">Achievements</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
 
-            <button class="menu-toggle"
-                    id="menuToggle"
-                    aria-label="Toggle navigation"
-                    aria-expanded="false">☰</button>
-        </nav>
-    </div>
-</header>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<main>
+  <main>
 
-    <!-- HERO -->
-    <section class="hero" id="home" style="border-top: none;">
-        <div class="container">
-            <div class="hero-content">
-                <div class="eyebrow">AI Researcher & Engineer</div>
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-tag">AI Researcher · Website Developer · UI/UX Designer</div>
 
-                <h1>Hennry <span>Malelak</span></h1>
+          <h1>
+            Hi, I'm Kelvin<br>
+            <span>Hennry Malelak.</span>
+          </h1>
 
-                <p class="hero-description">
-                    Master's researcher at Chonnam National University,
-                    focusing on Artificial Intelligence, Multimodal Deep Learning,
-                    Large Language Models, Retrieval-Augmented Generation,
-                    Digital Forensics, and UI/UX Design.
-                </p>
+          <p class="hero-description">
+            I am an AI researcher and technology enthusiast with experience in
+            multimodal deep learning, deepfake detection, Large Language Models,
+            Retrieval-Augmented Generation, website development, and UI/UX design.
+            I am interested in developing reliable and practical technology
+            solutions through research, engineering, and design.
+          </p>
 
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">
-                        Explore My Projects
-                    </a>
-
-                    <a href="https://github.com/HennryMalelak"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="btn btn-outline">
-                        GitHub Profile ↗
-                    </a>
-                </div>
-            </div>
+          <div class="button-group">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+            <a href="https://github.com/HennryMalelak" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub ↗</a>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- ABOUT -->
     <section id="about">
-        <div class="container">
-            <div class="section-label">Introduction</div>
-            <h2 class="section-title">About Me</h2>
+      <div class="container">
+        <div class="section-label">Introduction</div>
+        <h2 class="section-title">About Me</h2>
 
-            <div class="about-grid">
-                <div class="about-text">
-                    <p>
-                        I am a master's student and AI researcher at
-                        Chonnam National University, South Korea.
-                        My academic interests focus on developing
-                        intelligent systems through machine learning
-                        and advanced artificial intelligence techniques.
-                    </p>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am Kelvin Hennry Loudry Malelak, an AI researcher, website
+              developer, and UI/UX designer with an academic background in
+              Informatics Engineering/ computer science and Engineering. I completed my Bachelor's degree at
+              Dhyana Pura University in 2021 with a GPA of 3.67/4.00 and
+              graduated with Cum Laude distinction.
+            </p>
 
-                    <p>
-                        My research explores multimodal deepfake detection,
-                        combining information from different modalities
-                        to investigate the reliability, robustness, and
-                        interpretability of AI-based detection systems.
-                    </p>
+            <p>
+              I am currently pursuing my Master's degree at Chonnam National
+              University, South Korea. My research focuses on Artificial
+              Intelligence, particularly multimodal deepfake detection,
+              multimodal deep learning, Large Language Models (LLMs),
+              Retrieval-Augmented Generation (RAG), and digital forensics.
+            </p>
 
-                    <p>
-                        I am also interested in Large Language Models,
-                        Retrieval-Augmented Generation, graph-based
-                        reasoning, and the application of AI in
-                        digital forensics and security.
-                    </p>
+            <p>
+              My professional experience includes website development,
+              graphic design, IT support, and organizational leadership.
+              I have also worked on academic publications and research
+              projects involving machine learning and AI-based systems.
+            </p>
 
-                    <p>
-                        Beyond AI research, I also explore UI/UX design,
-                        focusing on user-centered interfaces, visual design,
-                        and digital experiences.
-                    </p>
+            <p>
+              Beyond AI research, I also explore UI/UX design, focusing on
+              user-centered interfaces, visual design, and digital experiences.
+              I enjoy combining technical knowledge, research, and creativity
+              to develop useful digital solutions.
+            </p>
 
-                    <div class="about-links">
-                        <a href="https://dribbble.com/HennryMalelak"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="btn btn-primary">
-                            Explore UI/UX Designs on Dribbble ↗
-                        </a>
-                    </div>
-                </div>
-
-                <div class="about-card">
-                    <h3>Academic Profile</h3>
-                    <p><strong>Institution:</strong><br>
-                        Chonnam National University
-                    </p>
-                    <p><strong>Academic Level:</strong><br>
-                        Master's Student
-                    </p>
-                    <p><strong>Research Domain:</strong><br>
-                        Artificial Intelligence
-                    </p>
-                    <p><strong>Location:</strong><br>
-                        South Korea
-                    </p>
-                </div>
+            <div class="button-group">
+              <a href="https://dribbble.com/HennryMalelak" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                Explore UI/UX Designs on Dribbble ↗
+              </a>
             </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-item">
+              <strong>Full Name</strong>
+              <span>Kelvin Hennry Loudry Malelak</span>
+            </div>
+
+            <div class="info-item">
+              <strong>Current Academic Status</strong>
+              <span>Master's Student</span>
+            </div>
+
+            <div class="info-item">
+              <strong>University</strong>
+              <span>Chonnam National University, South Korea</span>
+            </div>
+
+            <div class="info-item">
+              <strong>Undergraduate Degree</strong>
+              <span>Bachelor of Informatics Engineering</span>
+            </div>
+
+            <div class="info-item">
+              <strong>Undergraduate GPA</strong>
+              <span>3.67 / 4.00 — Cum Laude</span>
+            </div>
+
+            <div class="info-item">
+              <strong>Location</strong>
+              <span>South Korea / Indonesia</span>
+            </div>
+
+            <div class="info-item">
+              <strong>Languages</strong>
+              <span>Indonesian (Native), English</span>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- RESEARCH INTERESTS -->
     <section id="research">
-        <div class="container">
-            <div class="section-label">Research Focus</div>
-            <h2 class="section-title">Research Interests</h2>
+      <div class="container">
+        <div class="section-label">Academic Focus</div>
+        <h2 class="section-title">Research Interests</h2>
 
-            <p class="section-description">
-                My research interests involve intelligent systems,
-                multimodal learning, and AI-driven approaches to
-                information analysis and digital security.
+        <div class="grid">
+          <div class="card">
+            <h3>Multimodal Deep Learning</h3>
+            <p>
+              Exploring the integration of visual, audio, and textual
+              modalities to develop more effective and reliable AI systems.
             </p>
+          </div>
 
-            <div class="interest-grid">
-                <div class="interest-card">
-                    <div class="interest-icon">🧠</div>
-                    <h3>Multimodal AI</h3>
-                    <p>Learning and analyzing information across visual, audio, and textual modalities.</p>
-                </div>
+          <div class="card">
+            <h3>Multimodal Deepfake Detection</h3>
+            <p>
+              Developing detection approaches that analyze multiple
+              modalities to identify manipulated or synthetic media.
+            </p>
+          </div>
 
-                <div class="interest-card">
-                    <div class="interest-icon">🤖</div>
-                    <h3>Deep Learning</h3>
-                    <p>Neural network architectures and intelligent models for complex data analysis.</p>
-                </div>
+          <div class="card">
+            <h3>Large Language Models</h3>
+            <p>
+              Exploring LLM reasoning, model integration, and language-based
+              approaches for intelligent information processing.
+            </p>
+          </div>
 
-                <div class="interest-card">
-                    <div class="interest-icon">💬</div>
-                    <h3>Large Language Models</h3>
-                    <p>LLM reasoning, language understanding, and intelligent applications.</p>
-                </div>
+          <div class="card">
+            <h3>Retrieval-Augmented Generation</h3>
+            <p>
+              Building evidence-grounded AI systems that combine information
+              retrieval and language generation.
+            </p>
+          </div>
 
-                <div class="interest-card">
-                    <div class="interest-icon">🔎</div>
-                    <h3>RAG Systems</h3>
-                    <p>Retrieval-Augmented Generation for knowledge-grounded information processing.</p>
-                </div>
+          <div class="card">
+            <h3>Digital Forensics and AI Security</h3>
+            <p>
+              Investigating AI-supported approaches for digital evidence
+              analysis, content verification, and information integrity.
+            </p>
+          </div>
 
-                <div class="interest-card">
-                    <div class="interest-icon">🛡️</div>
-                    <h3>AI Security & Forensics</h3>
-                    <p>AI-based approaches to digital evidence, forensic analysis, and system reliability.</p>
-                </div>
-
-                <div class="interest-card">
-                    <div class="interest-icon">🎨</div>
-                    <h3>UI/UX Design</h3>
-                    <p>User-centered interfaces, visual design, and digital experiences.</p>
-                </div>
-            </div>
+          <div class="card">
+            <h3>UI/UX and Human-Centered Design</h3>
+            <p>
+              Designing intuitive interfaces and digital experiences through
+              user-centered design principles and visual communication.
+            </p>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <div class="container">
+        <div class="section-label">Academic Background</div>
+        <h2 class="section-title">Education</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">Master's Degree · South Korea</div>
+            <h3>Chonnam National University</h3>
+            <p>
+              Master's studies with research interests in Artificial
+              Intelligence, multimodal deep learning, and multimodal
+              deepfake detection.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">September 2017 – June 2021</div>
+            <h3>Dhyana Pura University</h3>
+            <p>
+              Bachelor of Informatics Engineering (S.Kom). GPA: 3.67/4.00
+              — Cum Laude.
+            </p>
+            <p>
+              Participated in student organizations, university and national
+              competitions, certification programs, and academic activities.
+              Served as a writer and presenter at national scientific
+              seminars for three consecutive years.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-label">Professional Background</div>
+        <h2 class="section-title">Work Experience</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">January 2022 – Present</div>
+            <h3>Website Developer</h3>
+            <p class="card-meta">De'Nyong Creative Studio</p>
+            <p>
+              Responsible for website development and implementation.
+              Through this role, I gained additional knowledge in the
+              medical field and contributed to helping a student complete
+              a final academic assignment while continuously improving
+              my development skills.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">October 2017 – November 2019</div>
+            <h3>Designer / IT Support</h3>
+            <p class="card-meta">Kelvin Digital</p>
+            <p>
+              Worked on book cover, poster, and website design. Also
+              provided IT support, including laptop and printer servicing.
+              Contributed to customer growth and generated approximately
+              IDR 30,000,000 in service sales.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORGANIZATION EXPERIENCE -->
+    <section id="organization">
+      <div class="container">
+        <div class="section-label">Leadership & Activities</div>
+        <h2 class="section-title">Organization Experience</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">June 2019 – July 2020</div>
+            <h3>Minister of Information Media</h3>
+            <p class="card-meta">Student Executive Board</p>
+            <p>
+              Managed organizational social media, created visual designs,
+              and documented events in collaboration with two staff members.
+              Improved social media presentation and helped attract more
+              followers through design updates.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">June 2018 – June 2019</div>
+            <h3>Minister of Information and Communication Technology</h3>
+            <p class="card-meta">Student Executive Board</p>
+            <p>
+              Coordinated social media management, design production,
+              and event documentation with one staff member.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">September 2017 – June 2018</div>
+            <h3>Staff of Information and Communication Technology</h3>
+            <p class="card-meta">Student Executive Board</p>
+            <p>
+              Supported social media management, graphic design,
+              and documentation of organizational activities.
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- TECHNICAL SKILLS -->
     <section id="skills">
-        <div class="container">
-            <div class="section-label">Technical Expertise</div>
-            <h2 class="section-title">Technical Skills</h2>
+      <div class="container">
+        <div class="section-label">Technical Capabilities</div>
+        <h2 class="section-title">Technical Skills</h2>
 
-            <div class="skills-wrapper">
-                <div class="skill-group">
-                    <h3>Artificial Intelligence & Machine Learning</h3>
-                    <div class="tags">
-                        <span class="tag">Machine Learning</span>
-                        <span class="tag">Deep Learning</span>
-                        <span class="tag">Multimodal AI</span>
-                        <span class="tag">LLM</span>
-                        <span class="tag">RAG</span>
-                        <span class="tag">Computer Vision</span>
-                        <span class="tag">NLP</span>
-                         <span class="tag">Graph</span>
-                    </div>
-                </div>
-
-                <div class="skill-group">
-                    <h3>Research & Development</h3>
-                    <div class="tags">
-                        <span class="tag">Model Development</span>
-                        <span class="tag">Experimental Evaluation</span>
-                        <span class="tag">Ablation Study</span>
-                        <span class="tag">Data Analysis</span>
-                        <span class="tag">Digital Forensics</span>
-                    </div>
-                </div>
-
-                <div class="skill-group">
-                    <h3>Programming & Tools</h3>
-                    <div class="tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">Git</span>
-                        <span class="tag">GitHub</span>
-                        <span class="tag">Jupyter Notebook</span>
-                        <span class="tag">Google Colab</span>
-                    </div>
-                </div>
-
-                <div class="skill-group">
-                    <h3>Cloud & Infrastructure</h3>
-                    <div class="tags">
-                        <span class="tag">Oracle Cloud Infrastructure</span>
-                        <span class="tag">IBM Cloud</span>
-                        <span class="tag">Aruba Networking</span>
-                        <span class="tag">Cloud Computing</span>
-                    </div>
-                </div>
-
-                <div class="skill-group">
-                    <h3>UI/UX & Design</h3>
-                    <div class="tags">
-                        <span class="tag">UI Design</span>
-                        <span class="tag">UX Design</span>
-                        <span class="tag">User-Centered Design</span>
-                        <span class="tag">Visual Design</span>
-                    </div>
-                </div>
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <h3>Artificial Intelligence</h3>
+            <div class="skill-list">
+              <span class="skill-tag">Machine Learning</span>
+              <span class="skill-tag">Deep Learning</span>
+              <span class="skill-tag">Multimodal AI</span>
+              <span class="skill-tag">LLM</span>
+              <span class="skill-tag">RAG</span>
+              <span class="skill-tag">Deepfake Detection</span>
             </div>
+          </div>
+
+          <div class="card skill-card">
+            <h3>Website Development</h3>
+            <div class="skill-list">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Responsive Design</span>
+              <span class="skill-tag">Backend Basics</span>
+              <span class="skill-tag">Testing</span>
+              <span class="skill-tag">Debugging</span>
+            </div>
+          </div>
+
+          <div class="card skill-card">
+            <h3>UI/UX & Digital Design</h3>
+            <div class="skill-list">
+              <span class="skill-tag">Adobe Photoshop</span>
+              <span class="skill-tag">Adobe XD</span>
+              <span class="skill-tag">Canva</span>
+              <span class="skill-tag">UI Design</span>
+              <span class="skill-tag">UX Design</span>
+              <span class="skill-tag">Visual Design</span>
+            </div>
+          </div>
+
+          <div class="card skill-card">
+            <h3>Research & Analysis</h3>
+            <div class="skill-list">
+              <span class="skill-tag">Academic Writing</span>
+              <span class="skill-tag">Scientific Publication</span>
+              <span class="skill-tag">Data Analysis</span>
+              <span class="skill-tag">Research Presentation</span>
+            </div>
+          </div>
+
+          <div class="card skill-card">
+            <h3>IT Support</h3>
+            <div class="skill-list">
+              <span class="skill-tag">Laptop Servicing</span>
+              <span class="skill-tag">Printer Servicing</span>
+              <span class="skill-tag">Troubleshooting</span>
+              <span class="skill-tag">Technical Support</span>
+            </div>
+          </div>
+
+          <div class="card skill-card">
+            <h3>Languages</h3>
+            <div class="skill-list">
+              <span class="skill-tag">Indonesian — Native</span>
+              <span class="skill-tag">English</span>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- PROJECTS -->
     <section id="projects">
-        <div class="container">
-            <div class="section-label">Research & Development</div>
-            <h2 class="section-title">Featured Projects</h2>
+      <div class="container">
+        <div class="section-label">Selected Work</div>
+        <h2 class="section-title">Featured Projects</h2>
 
-            <p class="section-description">
-                Selected research and development projects involving AI,
-                language models, graph reasoning, and digital forensics.
+        <div class="grid">
+          <div class="card">
+            <div class="card-meta">AI · Multimodal Deep Learning</div>
+            <h3>Multimodal Deepfake Detection</h3>
+            <p>
+              A research project focused on multimodal deepfake detection
+              by integrating visual, audio, and textual information to
+              improve detection performance, robustness, and interpretability.
             </p>
+            <a href="https://github.com/HennryMalelak/Deepfake-Detection"
+               target="_blank" rel="noopener noreferrer" class="card-link">
+              View on GitHub ↗
+            </a>
+          </div>
 
-            <div class="project-grid">
+          <div class="card">
+            <div class="card-meta">AI · Retrieval-Augmented Generation</div>
+            <h3>ForensicRAG</h3>
+            <p>
+              A text-based Retrieval-Augmented Generation system for fake
+              news detection, designed to support evidence-grounded analysis
+              and information verification.
+            </p>
+            <a href="https://github.com/HennryMalelak/ForensicRAG"
+               target="_blank" rel="noopener noreferrer" class="card-link">
+              View on GitHub ↗
+            </a>
+          </div>
 
-                <article class="project-card">
-                    <div class="project-type">AI Research</div>
-                    <h3>Multimodal Deepfake Detection</h3>
-                    <p>
-                        Research on multimodal deepfake detection,
-                        investigating the integration of visual,
-                        audio, and textual information to improve
-                        detection performance and robustness.
-                    </p>
-                    <div class="tags">
-                        <span class="tag">Multimodal AI</span>
-                        <span class="tag">Deep Learning</span>
-                        <span class="tag">Deepfake Detection</span>
-                    </div>
-                    <a class="project-link"
-                       href="https://github.com/HennryMalelak/Deepfake-Detection"
-                       target="_blank" rel="noopener noreferrer">
-                        View Repository ↗
-                    </a>
-                </article>
+          <div class="card">
+            <div class="card-meta">AI · Graph Reasoning</div>
+            <h3>GraphPlanner</h3>
+            <p>
+              A project exploring LLM-guided graph reasoning and
+              graph-based path planning for structured problem-solving.
+            </p>
+            <a href="https://github.com/HennryMalelak/GraphPlanner"
+               target="_blank" rel="noopener noreferrer" class="card-link">
+              View on GitHub ↗
+            </a>
+          </div>
 
-                <article class="project-card">
-                    <div class="project-type">AI & Digital Forensics</div>
-                    <h3>ForensicRAG</h3>
-                    <p>
-                        A text-based Retrieval-Augmented Generation
-                        system for fake news detection, exploring
-                        retrieval and language generation for
-                        evidence-grounded analysis.
-                    </p>
-                    <div class="tags">
-                        <span class="tag">RAG</span>
-                        <span class="tag">LLM</span>
-                        <span class="tag">Fake News Detection</span>
-                        <span class="tag">Digital Forensics</span>
-                    </div>
-                    <a class="project-link"
-                       href="https://github.com/HennryMalelak/ForensicRAG"
-                       target="_blank" rel="noopener noreferrer">
-                        View Repository ↗
-                    </a>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-type">Graph-based AI</div>
-                    <h3>GraphPlanner</h3>
-                    <p>
-                        An LLM-guided graph-based reasoning and
-                        path-planning project focused on structured
-                        decision-making and path reasoning.
-                    </p>
-                    <div class="tags">
-                        <span class="tag">LLM</span>
-                        <span class="tag">Graph Reasoning</span>
-                        <span class="tag">Path Planning</span>
-                    </div>
-                    <a class="project-link"
-                       href="https://github.com/HennryMalelak/GraphPlanner"
-                       target="_blank" rel="noopener noreferrer">
-                        View Repository ↗
-                    </a>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-type">Data Science</div>
-                    <h3>Indonesian Shopping Reviews Analysis</h3>
-                    <p>
-                        A data analysis project involving Indonesian
-                        shopping reviews, focusing on extracting
-                        insights from user-generated textual data.
-                    </p>
-                    <div class="tags">
-                        <span class="tag">Data Analysis</span>
-                        <span class="tag">NLP</span>
-                        <span class="tag">Python</span>
-                    </div>
-                    <a class="project-link"
-                       href="https://github.com/HennryMalelak/Indonesian-Shopping-Reviews-Analysis"
-                       target="_blank" rel="noopener noreferrer">
-                        View Repository ↗
-                    </a>
-                </article>
-
-            </div>
+          <div class="card">
+            <div class="card-meta">Data Analysis · Machine Learning</div>
+            <h3>Indonesian Shopping Reviews Analysis</h3>
+            <p>
+              A project focused on analyzing Indonesian shopping reviews
+              using data analysis and machine learning approaches.
+            </p>
+            <a href="https://github.com/HennryMalelak/Indonesian-Shopping-Reviews-Analysis"
+               target="_blank" rel="noopener noreferrer" class="card-link">
+              View on GitHub ↗
+            </a>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- PUBLICATIONS -->
     <section id="publications">
-        <div class="container">
-            <div class="section-label">Academic Contributions</div>
-            <h2 class="section-title">Publications</h2>
+      <div class="container">
+        <div class="section-label">Academic Contributions</div>
+        <h2 class="section-title">Publications</h2>
 
-            <div class="publication-list">
-
-                <article class="publication">
-                    <h3>
-                        ForensicRAG: A Text-Based Retrieval-Augmented
-                        Generation System for Fake News Detection
-                    </h3>
-                    <p>
-                        Research on a text-based Retrieval-Augmented
-                        Generation (RAG) system for fake news detection,
-                        combining information retrieval and language
-                        generation for evidence-grounded analysis.
-                    </p>
-                    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6264624"
-                       target="_blank" rel="noopener noreferrer">
-                        View Paper on SSRN ↗
-                    </a>
-                </article>
-
-                <article class="publication">
-                    <h3>
-                        Designing a Monitoring System for Monitoring
-                        Damage to Learning Facilities at Dhyana Pura University
-                    </h3>
-                    <p>
-                        Academic publication on the design of a monitoring
-                        system for identifying damage to university
-                        learning facilities.
-                    </p>
-                    <a href="https://jurnal.undhirabali.ac.id/index.php/sintesa/article/view/496"
-                       target="_blank" rel="noopener noreferrer">
-                        Read Publication ↗
-                    </a>
-                </article>
-
-                <article class="publication">
-                    <h3>
-                        Implementation of Naive Bayes Classification
-                        in Predicting Student Study Length
-                        (Case Study: Dhyana Pura University)
-                    </h3>
-                    <p>
-                        Research applying Naive Bayes classification
-                        to predict student study duration.
-                    </p>
-                    <a href="https://doi.org/10.31598/sintechjournal.v4i2.964"
-                       target="_blank" rel="noopener noreferrer">
-                        View DOI ↗
-                    </a>
-                </article>
-
-            </div>
+        <div class="card publication-card">
+          <span class="publication-type">Research Paper</span>
+          <h3>
+            ForensicRAG: A Text-Based Retrieval-Augmented Generation System
+            for Fake News Detection
+          </h3>
+          <p>
+            Research on a text-based RAG approach for fake news detection
+            and evidence-grounded information analysis.
+          </p>
+          <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6264624"
+             target="_blank" rel="noopener noreferrer" class="card-link">
+            Read Publication ↗
+          </a>
         </div>
+
+        <div class="card publication-card">
+          <span class="publication-type">Published Journal · October 2021</span>
+          <h3>
+            Implementation of Naive Bayes Classification in Predicting
+            Length of Study of Student (Case Study: Dhyana Pura University)
+          </h3>
+          <p>
+            Malelak, K., Ardiada, I., & Feoh, G. (2021).
+            SINTECH (Science and Information Technology) Journal,
+            4(2), 202–209.
+          </p>
+          <a href="https://doi.org/10.31598/sintechjournal.v4i2.964"
+             target="_blank" rel="noopener noreferrer" class="card-link">
+            View Journal ↗
+          </a>
+        </div>
+
+        <div class="card publication-card">
+          <span class="publication-type">Published Journal · November 2018</span>
+          <h3>
+            Design of Monitoring System for Monitoring Damage to Learning
+            Facilities at Dhyana Pura University
+          </h3>
+          <p>
+            Malelak, K., & Christian, A. (2018).
+            Research on a monitoring system for identifying and reporting
+            damage to university learning facilities.
+          </p>
+          <a href="https://jurnal.undhirabali.ac.id/index.php/sintesa/article/view/496"
+             target="_blank" rel="noopener noreferrer" class="card-link">
+            View Journal ↗
+          </a>
+        </div>
+      </div>
     </section>
 
-    <!-- AWARDS & ACHIEVEMENTS -->
-    <section id="achievements">
-        <div class="container">
-            <div class="section-label">Recognition & Achievements</div>
-            <h2 class="section-title">Awards & Achievements</h2>
+    <!-- AWARDS -->
+    <section id="awards">
+      <div class="container">
+        <div class="section-label">Recognition</div>
+        <h2 class="section-title">Awards & Achievements</h2>
 
-            <p class="section-description">
-                Academic achievements, competition awards, and
-                recognitions earned during my undergraduate studies
-                at Universitas Dhyana Pura.
+        <div class="grid">
+          <div class="card">
+            <div class="card-meta">1st Place · October 2021</div>
+            <h3>Best and Outstanding Graduate</h3>
+            <p>
+              Awarded at the XI Graduation Ceremony of Dhyana Pura University.
+              Selected among 15 graduates representing different study programs,
+              based on academic performance, organizational involvement,
+              and competition participation.
             </p>
+          </div>
 
-            <div class="publication-list">
+          <div class="card">
+            <div class="card-meta">1st Place · June 2020</div>
+            <h3>Outstanding Student Selection (MAWAPRES)</h3>
+            <p>
+              Selected as the university-level outstanding student
+              representing the Informatics Engineering study program
+              in the university's student achievement selection.
+            </p>
+            <a href="https://informatika.undhirabali.ac.id/2020/06/11/mahasiswa-teknik-informatika-terpilih-sebagai-mahasiswa-berprestasi-tingkat-universitas-2020-dan-mewakili-undhira-dalam-mawapres-2020/"
+               target="_blank" rel="noopener noreferrer" class="card-link">
+              Official Announcement ↗
+            </a>
+          </div>
 
-                <article class="publication">
-                    <div class="project-type">1st Place · 2020</div>
-                    <h3>
-                        First Place – Outstanding Student Selection
-                        (MAWAPRES) 2020
-                    </h3>
-                    <p>
-                        Awarded First Place in the Undergraduate
-                        Outstanding Student Selection at Universitas
-                        Dhyana Pura, representing the Informatics
-                        Engineering Study Program.
-                    </p>
-                    <a href="https://informatika.undhirabali.ac.id/2020/06/11/mahasiswa-teknik-informatika-terpilih-sebagai-mahasiswa-berprestasi-tingkat-universitas-2020-dan-mewakili-undhira-dalam-mawapres-2020/"
-                       target="_blank" rel="noopener noreferrer">
-                        View Official Announcement ↗
-                    </a>
-                </article>
+          <div class="card">
+            <div class="card-meta">2nd Place · October 2020</div>
+            <h3>Startup Weekend Indonesia Next Gen</h3>
+            <p>
+              Achieved second place with the Hatea-Mate startup team.
+              Contributed as the UI/UX Designer, developing the user
+              interface and user experience for the startup concept.
+            </p>
+          </div>
 
-                <article class="publication">
-                    <div class="project-type">2nd Place · October 2020</div>
-                    <h3>
-                        Runner-Up – Startup Weekend Indonesia
-                        (SWI) NextGen 2020
-                    </h3>
-                    <p>
-                        Achieved 2nd Place with Team Hatea-Mate
-                        in Startup Weekend Indonesia NextGen 2020.
-                        Team members: Helena, Ni Komang Nilawati,
-                        Kelvin Hennry Loudry Malelak, and Yohanes Desta.
-                    </p>
-                    <p>
-                        Competition: Startup Weekend Indonesia,
-                        in partnership with Google for Startups.
-                    </p>
-                </article>
+          <div class="card">
+            <div class="card-meta">1st Place · November 2020</div>
+            <h3>High Loyalty Speakers</h3>
+            <p>
+              Recognized by the university for consistently participating
+              as a scientific writer and presenter since 2018, across
+              national-level academic seminar activities.
+            </p>
+          </div>
 
-                <article class="publication">
-                    <div class="project-type">1st Rank · 2021</div>
-                    <h3>First Rank – Yudisium & Graduation XI</h3>
-                    <p>
-                        Recognized as the First-Ranked Outstanding
-                        and High-Achieving Graduate at the 11th
-                        Yudisium and Graduation Ceremony of
-                        Universitas Dhyana Pura.
-                    </p>
-                </article>
+          <div class="card">
+            <div class="card-meta">Academic Distinction · June 2021</div>
+            <h3>Cum Laude Graduate</h3>
+            <p>
+              Completed the Bachelor's degree in Informatics Engineering
+              at Dhyana Pura University with a GPA of 3.67/4.00.
+            </p>
+          </div>
 
-                <article class="publication">
-                    <div class="project-type">Best Graduate · 2021</div>
-                    <h3>
-                        Best Graduate – Bachelor of Informatics Engineering
-                    </h3>
-                    <p>
-                        Recognized as the Best Graduate of the
-                        Bachelor of Informatics Engineering Program
-                        at Universitas Dhyana Pura, during the
-                        11th Yudisium and Graduation Ceremony in 2021.
-                    </p>
-                </article>
-
-            </div>
+          <div class="card">
+            <div class="card-meta">Leadership · 2017–2020</div>
+            <h3>Student Executive Board</h3>
+            <p>
+              Served in the Information and Communication Technology
+              Ministry and later as Minister of Information Media,
+              contributing to organizational communication, visual design,
+              social media management, and event documentation.
+            </p>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- CERTIFICATIONS -->
     <section id="certifications">
-        <div class="container">
-            <div class="section-label">Professional Development</div>
-            <h2 class="section-title">Certifications</h2>
+      <div class="container">
+        <div class="section-label">Professional Development</div>
+        <h2 class="section-title">Certifications & Training</h2>
 
-            <div class="cert-grid">
+        <div class="grid">
+          <div class="card">
+            <div class="card-meta">Oracle University · August 2025</div>
+            <h3>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</h3>
+            <p>
+              Oracle Cloud Infrastructure foundations certification.
+            </p>
+            <p style="margin-top: 10px;">
+              Certificate ID: 102407933OCI25FNDCFA
+            </p>
+          </div>
 
-                <div class="cert-card">
-                    <h3>
-                        Oracle Cloud Infrastructure 2025
-                        Certified Foundations Associate
-                    </h3>
-                    <p>Oracle University</p>
-                    <p>Issued: August 23, 2025</p>
-                    <p>Certificate ID: 102407933OCI25FNDCFA</p>
-                </div>
+          <div class="card">
+            <div class="card-meta">IBM · June 2025</div>
+            <h3>IBM Cloud Advocate Essentials</h3>
+            <p>
+              Professional learning credential covering IBM Cloud
+              fundamentals and cloud technology concepts.
+            </p>
+            <a href="https://www.credly.com/badges/361e5838-fd19-4db6-a4e8-7ffde0ffac0b"
+               target="_blank" rel="noopener noreferrer" class="card-link">
+              View Credential ↗
+            </a>
+          </div>
 
-                <div class="cert-card">
-                    <h3>IBM Cloud Advocate Essentials</h3>
-                    <p>IBM</p>
-                    <p>Issued: June 27, 2025</p>
-                    <a href="https://www.credly.com/badges/361e5838-fd19-4db6-a4e8-7ffde0ffac0b"
-                       target="_blank" rel="noopener noreferrer">
-                        Verify Credential ↗
-                    </a>
-                </div>
+          <div class="card">
+            <div class="card-meta">Aruba</div>
+            <h3>Aruba Certification of Proficiency</h3>
+            <p>
+              Professional proficiency certification in Aruba technology.
+            </p>
+          </div>
 
-                <div class="cert-card">
-                    <h3>Aruba Certification of Proficiency</h3>
-                    <p>Aruba Networking</p>
-                    <p>Networking Technologies</p>
-                </div>
+          <div class="card">
+            <div class="card-meta">Digital Talent Scholarship · Indonesia</div>
+            <h3>AI Junior Developer</h3>
+            <p>
+              Training program under the Fresh Graduate Academy of
+              the Indonesian Ministry of Communication and Technology,
+              focused on Artificial Intelligence Junior Developer skills.
+            </p>
+          </div>
 
-                <div class="cert-card">
-                    <h3>AI Junior Developer</h3>
-                    <p>Dicoding – Digital Talent Scholarship (DTS)</p>
-                    <p>Artificial Intelligence Development</p>
-                </div>
+          <div class="card">
+            <div class="card-meta">Duniacoding</div>
+            <h3>UI/UX Design Training</h3>
+            <p>
+              Participated in UI/UX design training to develop knowledge
+              and skills in interface and user experience design.
+            </p>
+          </div>
 
-            </div>
+          <div class="card">
+            <div class="card-meta">Schoter</div>
+            <h3>Webinars & Professional Learning</h3>
+            <p>
+              Participated in professional webinars and learning activities
+              to expand knowledge and stay informed about technology.
+            </p>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contact">
-        <div class="container">
-            <div class="section-label">Get in Touch</div>
-            <h2 class="section-title">Contact</h2>
+      <div class="container">
+        <div class="section-label">Get in Touch</div>
+        <h2 class="section-title">Contact Me</h2>
 
-            <div class="contact-box">
-                <p>
-                    I am interested in academic collaboration,
-                    AI research, UI/UX design, and technology development.
-                    Feel free to explore my work or connect with me.
-                </p>
+        <p style="color: var(--muted); font-size: 14px; max-width: 650px; margin-bottom: 30px;">
+          I am open to research collaboration, AI projects, website
+          development, UI/UX design opportunities, and professional
+          discussions. Feel free to reach out.
+        </p>
 
-                <div class="contact-links">
-                    <a class="btn btn-primary"
-                       href="https://github.com/HennryMalelak"
-                       target="_blank" rel="noopener noreferrer">
-                        GitHub ↗
-                    </a>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <strong>Email</strong>
+            <a href="mailto:hennrymalelak@gmail.com">
+              hennrymalelak@gmail.com
+            </a>
+          </div>
 
-                    <a class="btn btn-outline"
-                       href="https://dribbble.com/HennryMalelak"
-                       target="_blank" rel="noopener noreferrer">
-                        Dribbble ↗
-                    </a>
-                </div>
-            </div>
+          <div class="contact-card">
+            <strong>GitHub</strong>
+            <a href="https://github.com/HennryMalelak" target="_blank" rel="noopener noreferrer">
+              github.com/HennryMalelak
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <strong>Dribbble — UI/UX Design</strong>
+            <a href="https://dribbble.com/HennryMalelak" target="_blank" rel="noopener noreferrer">
+              dribbble.com/HennryMalelak
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <strong>Portfolio Website</strong>
+            <a href="https://hennrymalelak.github.io/" target="_blank" rel="noopener noreferrer">
+              hennrymalelak.github.io
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <strong>Location</strong>
+            <span>South Korea / Indonesia</span>
+          </div>
         </div>
+      </div>
     </section>
 
-</main>
+  </main>
 
-<footer>
+  <footer>
     <div class="container">
-        <p>
-            © <span id="year"></span> Hennry Malelak.
-            Academic, AI Research & Design Portfolio.
-        </p>
+      <p>
+        © <span id="year"></span> Kelvin Hennry Loudry Malelak.
+        Built with <span class="footer-accent">passion</span> for technology,
+        research, and design.
+      </p>
     </div>
-</footer>
+  </footer>
 
-<script>
-    // Automatically update copyright year
-    document.getElementById("year").textContent =
-        new Date().getFullYear();
-
-    // Mobile navigation
+  <script>
     const menuToggle = document.getElementById("menuToggle");
     const navLinks = document.getElementById("navLinks");
 
-    menuToggle.addEventListener("click", function () {
-        const isOpen = navLinks.classList.toggle("active");
-
-        menuToggle.setAttribute("aria-expanded", isOpen);
-        menuToggle.textContent = isOpen ? "✕" : "☰";
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
     });
 
-    // Close mobile menu after selecting a section
-    document.querySelectorAll(".nav-links a").forEach(function (link) {
-        link.addEventListener("click", function () {
-            navLinks.classList.remove("active");
-            menuToggle.setAttribute("aria-expanded", "false");
-            menuToggle.textContent = "☰";
-        });
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+      });
     });
-</script>
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>
